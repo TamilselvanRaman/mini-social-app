@@ -1,0 +1,213 @@
+/* Instagram-Style Sidebar */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 245px;
+  height: 100vh;
+  background: var(--bg-primary);
+  border-right: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+  z-index: 100;
+  padding: var(--space-sm) 0;
+}
+
+/* Logo */
+.sidebar-logo {
+  padding: var(--space-2xl) var(--space-lg);
+  margin-bottom: var(--space-sm);
+}
+
+.sidebar-logo-text {
+  font-size: 29px;
+  font-weight: 700;
+  color: var(--text-primary);
+  font-family: 'Billabong', cursive;
+  cursor: pointer;
+}
+
+/* Navigation */
+.sidebar-nav {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.sidebar-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: 12px var(--space-2xl);
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.1s ease;
+  text-align: left;
+  width: 100%;
+  border-radius: var(--border-radius);
+  margin: 4px 0;
+}
+
+.sidebar-item svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.sidebar-item:hover {
+  background: var(--bg-secondary);
+}
+
+.sidebar-item.active {
+  font-weight: 700;
+}
+
+.sidebar-item.active svg {
+  stroke-width: 2.5;
+}
+
+/* Avatar */
+.sidebar-avatar {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--ig-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  flex-shrink: 0;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+  padding: 12px var(--space-2xl);
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: background 0.1s ease;
+  text-align: left;
+  width: 100%;
+  border-radius: var(--border-radius);
+  margin-top: auto;
+  margin-bottom: var(--space-lg);
+}
+
+.theme-toggle svg {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+  background: var(--bg-secondary);
+}
+
+/* Responsive */
+@media (max-width: 1264px) {
+  .sidebar {
+    width: 72px;
+    padding: var(--space-sm);
+  }
+  
+  .sidebar-logo {
+    padding: var(--space-2xl) var(--space-md);
+  }
+  
+  .sidebar-logo-text {
+    font-size: 20px;
+  }
+  
+  .sidebar-item {
+    padding: 12px;
+    justify-content: center;
+  }
+  
+  .sidebar-item span {
+    display: none;
+  }
+
+  .theme-toggle {
+    padding: 12px;
+    justify-content: center;
+  }
+
+  .theme-toggle span {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    height: 60px;
+    bottom: 0;
+    top: auto;
+    border-right: none;
+    border-top: 1px solid var(--ig-border);
+    flex-direction: row;
+    padding: 0;
+    z-index: 100;
+  }
+  
+  .sidebar-logo {
+    display: none;
+  }
+  
+  .sidebar-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    padding: 0;
+    overflow-x: auto;
+  }
+  
+  .sidebar-item {
+    flex: 1;
+    padding: var(--space-sm);
+    margin: 0;
+    min-width: 60px;
+  }
+  
+  .sidebar-item span {
+    display: none;
+  }
+
+  .theme-toggle {
+    padding: var(--space-sm);
+    margin: 0;
+    min-width: 60px;
+    flex: 1;
+  }
+
+  .theme-toggle span {
+    display: none;
+  }
+}
+
+/* Dark mode adjustments */
+[data-theme="dark"] .sidebar {
+  background: #000000;
+  border-color: var(--border-color);
+}
+
+[data-theme="dark"] .sidebar-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.05);
+}

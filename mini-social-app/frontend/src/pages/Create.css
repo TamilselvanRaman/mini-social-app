@@ -1,0 +1,30 @@
+/* Instagram-Style Create Page */
+.create-container {
+  min-height: 100vh;
+  margin-left: 245px;
+  background: var(--bg-secondary);
+  padding: var(--space-2xl) 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-content {
+  max-width: 600px;
+  width: 100%;
+  padding: 0 var(--space-xl);
+}
+
+/* Responsive */
+@media (max-width: 1264px) {
+  .create-container {
+    margin-left: 72px;
+  }
+}
+
+@media (max-width: 768px) {
+  .create-container {
+    margin-left: 0;
+    margin-bottom: 60px;
+  }
+}

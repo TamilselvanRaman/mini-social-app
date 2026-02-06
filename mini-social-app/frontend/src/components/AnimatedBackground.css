@@ -1,0 +1,20 @@
+/* Simple Background - Adapts to Theme */
+.animated-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: -1;
+  background: var(--bg-primary);
+}
+
+/* Remove gradient layers - keeping structure for compatibility */
+.gradient-layer {
+  display: none;
+}
+
+/* Dark theme */
+[data-theme="dark"] .animated-bg {
+  background: #000000;
+}

@@ -1,0 +1,79 @@
+/* Instagram-Style Feed */
+.feed-container {
+  min-height: 100vh;
+  margin-left: 245px;
+  background: var(--ig-background);
+  padding-top: var(--space-2xl);
+}
+
+.feed-layout {
+  max-width: 630px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+/* Feed Posts */
+.feed-posts {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+/* Suggestions Sidebar */
+.feed-suggestions {
+  position: sticky;
+  top: var(--space-2xl);
+  height: fit-content;
+}
+
+/* Responsive */
+@media (max-width: 1264px) {
+  .feed-container {
+    margin-left: 72px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .feed-layout {
+    grid-template-columns: 1fr;
+    max-width: 600px;
+  }
+
+  .feed-suggestions {
+    display: none;
+  }
+
+  .feed-content {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .feed-container {
+    margin-left: 0;
+    margin-bottom: 70px;
+    padding-top: var(--space-lg);
+  }
+
+  .feed-layout {
+    padding: 0;
+    max-width: 100%;
+  }
+
+  .feed-posts {
+    gap: 0;
+  }
+
+  .post-card {
+    border-radius: 0;
+    border-left: none;
+    border-right: none;
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .feed-container {
+    padding-top: var(--space-sm);
+  }
+}

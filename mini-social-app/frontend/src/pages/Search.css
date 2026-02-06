@@ -1,0 +1,148 @@
+/* Instagram-Style Search */
+.search-container {
+  min-height: 100vh;
+  margin-left: 245px;
+  background: var(--ig-background);
+  padding: var(--space-2xl) 0;
+}
+
+.search-content {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 var(--space-xl);
+}
+
+.search-header h2 {
+  font-size: 24px;
+  margin-bottom: var(--space-xl);
+  font-weight: 700;
+}
+
+/* Search Input */
+.search-input-wrapper {
+  position: relative;
+  margin-bottom: var(--space-xl);
+}
+
+.search-input {
+  width: 100%;
+  padding: 10px 16px;
+  padding-right: 48px;
+  background: var(--ig-white);
+  border: 1px solid var(--ig-border);
+  border-radius: var(--border-radius);
+  font-size: 14px;
+}
+
+.clear-search {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: var(--ig-gray);
+  font-size: 20px;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.clear-search:hover {
+  opacity: 0.5;
+}
+
+/* Search Results */
+.search-results {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius);
+}
+
+.users-list {
+  max-height: calc(100vh - 250px);
+  overflow-y: auto;
+}
+
+.user-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: var(--space-sm) var(--space-lg);
+  cursor: pointer;
+  border-bottom: 1px solid var(--ig-border);
+  transition: background 0.1s ease;
+}
+
+.user-item:last-child {
+  border-bottom: none;
+}
+
+.user-item:hover {
+  background: var(--ig-background);
+}
+
+.user-avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--ig-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  flex-shrink: 0;
+}
+
+.user-info {
+  flex: 1;
+}
+
+.user-name {
+  font-weight: 600;
+  font-size: 14px;
+  color: var(--ig-black);
+}
+
+.user-email {
+  font-size: 14px;
+  color: var(--ig-gray);
+}
+
+.chevron-icon {
+  color: var(--ig-gray);
+  flex-shrink: 0;
+}
+
+/* No Results */
+.no-results {
+  text-align: center;
+  padding: var(--space-3xl);
+}
+
+.no-results p {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--ig-black);
+  margin-bottom: var(--space-sm);
+}
+
+.no-results span {
+  color: var(--ig-gray);
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 1264px) {
+  .search-container {
+    margin-left: 72px;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-container {
+    margin-left: 0;
+    margin-bottom: 60px;
+  }
+}
